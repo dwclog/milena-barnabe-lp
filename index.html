@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Mentoria de 4 meses para fotógrafas e videomakers, com Milena Barnabé. Treinamento presencial incluso."
+    />
+    <meta name="theme-color" content="#f2f2f4" />
+    <meta property="og:title" content="A Trilha do Audiovisual | Milena Barnabé" />
+    <meta property="og:description" content="Mentoria de 4 meses para fotógrafas e videomakers." />
+    <meta property="og:type" content="website" />
+    <title>A Trilha do Audiovisual</title>
+    <link rel="icon" href="assets/img/avatar.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..400&display=swap"
+    />
+
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/glass.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <svg class="sprite" width="0" height="0" aria-hidden="true">
+      <symbol
+        id="i-wa"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M3.5 20.5l1.3-4.2a8.6 8.6 0 1 1 3.1 3.1z" />
+        <path
+          d="M9 8.2c.3-.5 1-.5 1.2 0l.8 1.8-.8 1c.7 1.4 1.7 2.4 3.1 3.1l1-.9 1.8.8c.4.2.4 1-.1 1.4-.7.7-1.8.8-2.7.5-2.7-.9-4.6-2.9-5.4-5.4-.2-.8.4-1.800 1.1-2.300z"
+        />
+      </symbol>
+      <symbol
+        id="i-chat"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M4 5h16v11H10l-5 4v-4H4z" />
+        <path d="M8 9.500h8M8 12.500h5" />
+      </symbol>
+      <symbol
+        id="i-trail"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.4"
+        stroke-linecap="round"
+      >
+        <circle cx="5" cy="19" r="2" />
+        <circle cx="19" cy="5" r="2" />
+        <path d="M7 19h8a3.500 3.500 0 0 0 0-7H9a3.500 3.500 0 0 1 0-7h8" />
+      </symbol>
+      <symbol
+        id="i-cam"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.4"
+        stroke-linejoin="round"
+      >
+        <path d="M3 8h4l2-3h6l2 3h4v11H3z" />
+        <circle cx="12" cy="13" r="3.500" />
+      </symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+        <rect x="3.500" y="3.500" width="17" height="17" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17" cy="7" r=".6" fill="currentColor" />
+      </symbol>
+      <symbol
+        id="i-go"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </symbol>
+    </svg>
+
+    <div class="progress" id="progresso" aria-hidden="true"></div>
+
+    <nav class="nav wrap" aria-label="Navegação">
+      <ul>
+        <li><a href="#mentoria">Mentoria</a></li>
+        <li><a href="#historia">História</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <header class="hero wrap" id="inicio">
+        <img class="brand" src="assets/img/logo.png" alt="A Trilha do Audiovisual" />
+        <div class="portrait">
+          <img src="assets/img/milena.png" alt="Milena Barnabé de blazer rosa claro e brincos turquesa" />
+          <div class="focus" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="who"><strong>Milena Barnabé</strong><span>Audiovisual documental, sensível e criativo</span></div>
+        </div>
+        <div class="intro">
+          <h1>Transforme o seu negócio no audiovisual.</h1>
+          <p>
+            Mentoria de 4 meses para fotógrafas e videomakers, com conhecimento prático para você aplicar no seu
+            trabalho.
+          </p>
+          <ul class="tags">
+            <li class="tag">4 meses de acompanhamento</li>
+            <li class="tag">Treinamento presencial incluso</li>
+          </ul>
+        </div>
+        <div class="links" id="links">
+          <a class="btn main" data-wa="mentoria" target="_blank" rel="noopener"
+            ><svg width="24" height="24"><use href="#i-wa" /></svg
+            ><span>Quero fazer a mentoria<small>Fale comigo pelo WhatsApp</small></span
+            ><svg class="arrow"><use href="#i-go" /></svg
+          ></a>
+          <a class="btn" href="#mentoria"
+            ><svg width="24" height="24"><use href="#i-trail" /></svg
+            ><span>Conhecer a mentoria<small>O que você vai aprender</small></span
+            ><svg class="arrow"><use href="#i-go" /></svg
+          ></a>
+          <a class="btn" data-wa="trabalho" target="_blank" rel="noopener"
+            ><svg width="24" height="24"><use href="#i-chat" /></svg
+            ><span>Contratar meu trabalho<small>Documentários, bastidores e outros projetos</small></span
+            ><svg class="arrow"><use href="#i-go" /></svg
+          ></a>
+          <a class="btn" href="#historia"
+            ><svg width="24" height="24"><use href="#i-cam" /></svg
+            ><span>Minha história<small>Do banco para o audiovisual</small></span
+            ><svg class="arrow"><use href="#i-go" /></svg
+          ></a>
+          <a class="btn" data-ig hidden target="_blank" rel="noopener"
+            ><svg width="24" height="24"><use href="#i-ig" /></svg><span>Instagram<small data-ig-user></small></span
+            ><svg class="arrow"><use href="#i-go" /></svg
+          ></a>
+        </div>
+      </header>
+
+      <div class="ticker" aria-label="Temas da mentoria">
+        <div class="track">
+          <ul>
+            <li>Fidelização de clientes</li>
+            <li>Processos</li>
+            <li>Equipamentos</li>
+            <li>Iluminação</li>
+            <li>Direção</li>
+            <li>Lightroom</li>
+            <li>Premiere</li>
+            <li>Treinamento presencial</li>
+          </ul>
+          <ul aria-hidden="true">
+            <li>Fidelização de clientes</li>
+            <li>Processos</li>
+            <li>Equipamentos</li>
+            <li>Iluminação</li>
+            <li>Direção</li>
+            <li>Lightroom</li>
+            <li>Premiere</li>
+            <li>Treinamento presencial</li>
+          </ul>
+        </div>
+      </div>
+
+      <section id="mentoria" class="wrap">
+        <div class="head">
+          <p class="label">A mentoria</p>
+          <h2>Uma trilha de 4 meses, com acompanhamento</h2>
+          <p>
+            Para fotógrafas e videomakers que querem transformar o próprio negócio: fidelizar clientes, organizar
+            processos e evoluir no set e na edição.
+          </p>
+        </div>
+        <div class="mentor">
+          <div class="card">
+            <ul class="trail">
+              <li class="stop">
+                <h3>Seu negócio</h3>
+                <p>A base para o seu trabalho se sustentar.</p>
+                <ul class="chips">
+                  <li>Fidelização de clientes</li>
+                  <li>Organização de processos</li>
+                </ul>
+              </li>
+              <li class="stop">
+                <h3>No set</h3>
+                <p>O que está por trás de cada imagem.</p>
+                <ul class="chips">
+                  <li>Equipamentos</li>
+                  <li>Iluminação</li>
+                  <li>Direção</li>
+                </ul>
+              </li>
+              <li class="stop">
+                <h3>Na edição</h3>
+                <p>Aulas para finalizar fotos e vídeos.</p>
+                <ul class="chips">
+                  <li>Lightroom</li>
+                  <li>Premiere</li>
+                </ul>
+              </li>
+              <li class="stop">
+                <h3>E muito mais</h3>
+                <p>Conhecimento prático ao longo de todo o acompanhamento.</p>
+              </li>
+            </ul>
+          </div>
+          <div class="facts">
+            <div class="extra">
+              <h3>4 meses de acompanhamento</h3>
+              <p>Tempo para aprender, aplicar no seu trabalho e ajustar o caminho.</p>
+            </div>
+            <div class="extra">
+              <h3>Treinamento presencial</h3>
+              <p>Já incluso na mentoria, para viver na prática o que só se aprende com a mão na massa.</p>
+            </div>
+            <div class="extra">
+              <h3>Valores e próxima turma</h3>
+              <p>Chame no WhatsApp para receber as informações.</p>
+            </div>
+            <a class="btn" data-wa="mentoria" target="_blank" rel="noopener"
+              ><span>Quero saber como funciona</span><svg class="arrow"><use href="#i-go" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <blockquote class="quote">
+          <p>“O vídeo não é só técnica. Para contar a história de alguém, <em>existem muitas camadas.</em>”</p>
+          <footer>Milena Barnabé</footer>
+        </blockquote>
+      </section>
+
+      <section id="historia" class="wrap">
+        <div class="story">
+          <div class="head">
+            <p class="label">Quem vai te acompanhar</p>
+            <h2>Do banco para o audiovisual</h2>
+            <p>Milena é forte, corajosa e apaixonada por contar histórias.</p>
+          </div>
+          <div class="chapters">
+            <article class="chapter">
+              <h3>Onde tudo começou</h3>
+              <p>
+                Sou do interior do Mato Grosso do Sul. Perdi minha mãe aos seis anos, e foram vários capítulos até
+                chegar aqui. Desde nova descobri que amava fotografia. Por volta dos 13 anos veio a primeira câmera, e
+                eu amava registrar tudo e todos. É assim até hoje.
+              </p>
+            </article>
+            <article class="chapter">
+              <h3>O sonho do cinema</h3>
+              <p>
+                Meu sonho era estudar cinema, mas eu trabalhava em um banco e não consegui me mudar para São Paulo. Fiz
+                Publicidade e Propaganda porque o curso tinha uma matéria de fotografia.
+              </p>
+            </article>
+            <article class="chapter">
+              <h3>Por trás das câmeras</h3>
+              <p>
+                Sempre amei entender os processos. Tive a linda oportunidade de conhecer os bastidores de uma novela na
+                Globo e ver tantas pessoas trabalhando, cada uma com a sua função. Me desenvolvi fazendo cursos e
+                vivendo a prática.
+              </p>
+            </article>
+            <article class="chapter">
+              <h3>A decisão</h3>
+              <p>
+                Quando decidi sair do banco para viver do audiovisual, ouvi que passaria fome na profissão. Mas algo
+                dentro de mim queimava: vai, vai dar certo. Fui contra a maré e, graças a Deus, segui o que meu coração,
+                o Espírito Santo, me disse para fazer. Tudo o que tenho e sou vem dEle e é por Ele.
+              </p>
+            </article>
+            <article class="chapter">
+              <h3>Meu jeito de contar histórias</h3>
+              <p>
+                Meu estilo é documental, sensível e criativo. É no documentário e nos bastidores que eu realmente me
+                encontro, e amo ver as pessoas se emocionarem com o meu trabalho. Entendi que não precisava saber de
+                tudo, mas precisava conhecer um pouco sobre tudo. Isso me fez evoluir como pessoa e profissional. E eu
+                nunca pensei em desistir.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="duvidas" class="wrap">
+        <div class="head">
+          <p class="label">Dúvidas</p>
+          <h2>Antes de começar</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Para quem é a mentoria?</summary>
+            <p>Para fotógrafas e videomakers que querem transformar o próprio negócio com conhecimento prático.</p>
+          </details>
+          <details>
+            <summary>Quanto tempo dura?</summary>
+            <p>São 4 meses de acompanhamento.</p>
+          </details>
+          <details>
+            <summary>Tem encontro presencial?</summary>
+            <p>Sim. O treinamento presencial está incluso. Consulte local e data pelo WhatsApp.</p>
+          </details>
+          <details>
+            <summary>Quais programas de edição são ensinados?</summary>
+            <p>A mentoria tem aulas de edição no Lightroom e no Premiere, entre outros conteúdos.</p>
+          </details>
+          <details>
+            <summary>Como saber o valor e quando começa?</summary>
+            <p>É só chamar no WhatsApp pelo botão desta página.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="contato" class="wrap">
+        <div class="card contact">
+          <div class="head">
+            <p class="label">Contato</p>
+            <h2>Vamos conversar?</h2>
+            <p>Conte em que momento o seu trabalho está e tire suas dúvidas sobre a mentoria.</p>
+            <div class="number">
+              <span>WhatsApp <b id="fone">(67) 98179-3841</b></span
+              ><button class="copy" id="copiar" type="button">Copiar número</button>
+            </div>
+          </div>
+          <div class="links">
+            <a class="btn main" data-wa="mentoria" target="_blank" rel="noopener"
+              ><svg width="24" height="24"><use href="#i-wa" /></svg
+              ><span>Falar sobre a mentoria<small>Abre o WhatsApp</small></span
+              ><svg class="arrow"><use href="#i-go" /></svg
+            ></a>
+            <a class="btn" data-wa="trabalho" target="_blank" rel="noopener"
+              ><svg width="24" height="24"><use href="#i-chat" /></svg
+              ><span>Contratar meu trabalho<small>Abre o WhatsApp</small></span
+              ><svg class="arrow"><use href="#i-go" /></svg
+            ></a>
+            <a class="btn" data-ig hidden target="_blank" rel="noopener"
+              ><svg width="24" height="24"><use href="#i-ig" /></svg><span>Instagram<small data-ig-user></small></span
+              ><svg class="arrow"><use href="#i-go" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <img src="assets/img/logo-branco.png" alt="A Trilha do Audiovisual" />
+        <p>Mentoria para fotógrafas e videomakers, com Milena Barnabé.</p>
+      </div>
+    </footer>
+
+    <a class="float off" id="flutuante" data-wa="mentoria" target="_blank" rel="noopener"
+      ><svg width="20" height="20"><use href="#i-wa" /></svg>WhatsApp</a
+    >
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>
