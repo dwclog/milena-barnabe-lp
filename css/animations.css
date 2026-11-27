@@ -35,10 +35,15 @@
   border-width: 0 1.5px 1.5px 0;
 }
 
+/* aguardando a vez de entrar na tela (classe aplicada por js/animations.js) */
+.espera {
+  opacity: 0;
+}
+
 /* ---------- com movimento ---------- */
 @media (prefers-reduced-motion: no-preference) {
   /* abertura */
-  .nav {
+  .nav ul {
     animation: drop 0.7s var(--ease) backwards;
   }
   .brand {
@@ -168,18 +173,12 @@
     opacity: 0;
     scale: 1.18;
   }
-  25% {
+  30% {
     opacity: 1;
   }
-  55% {
+  60% {
     opacity: 1;
     scale: 1;
-  }
-  65% {
-    opacity: 0.25;
-  }
-  75% {
-    opacity: 1;
   }
   100% {
     opacity: 0;

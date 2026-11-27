@@ -48,8 +48,6 @@
 .nav ul,
 .btn,
 .who,
-.tag,
-.copy,
 .card,
 .faq details,
 .facts,
@@ -174,6 +172,12 @@ section {
 .tag {
   background: var(--glass-soft);
   box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.9);
+}
+
+/* sem desfoque próprio: fica dentro de um bloco que anima */
+.facts .btn {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
 }
 
 /* ---------- cartões e etiquetas ---------- */

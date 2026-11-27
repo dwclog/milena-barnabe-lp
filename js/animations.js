@@ -6,6 +6,8 @@
     Element.prototype.animate
   ) {
     const curva = "cubic-bezier(.2,.7,.2,1)";
+    // Só anima o que ainda está fora da tela. Esses elementos ficam escondidos
+    // desde já, para não aparecerem antes de a animação começar.
     const entrar = (seletor, de, passo = 0) => {
       const obs = new IntersectionObserver(
         (es) => {
@@ -18,11 +20,16 @@
               ],
               { duration: 850, delay: i * passo, easing: curva, fill: "backwards" },
             );
+            e.target.classList.remove("espera");
           });
         },
         { rootMargin: "0px 0px -6% 0px" },
       );
-      document.querySelectorAll(seletor).forEach((el) => obs.observe(el));
+      document.querySelectorAll(seletor).forEach((el) => {
+        if (el.getBoundingClientRect().top < innerHeight) return; // já visível: não mexe
+        el.classList.add("espera");
+        obs.observe(el);
+      });
     };
     entrar("main section .head", { translate: "0 34px" });
     entrar(".mentor .card, .contact.card", { translate: "0 50px", scale: ".96" });
