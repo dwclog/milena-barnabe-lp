@@ -31,6 +31,7 @@
         obs.observe(el);
       });
     };
+    entrar(".gallery img", { translate: "0 50px", scale: ".96" });
     entrar("main section .head", { translate: "0 34px" });
     entrar(".mentor .card, .contact.card", { translate: "0 50px", scale: ".96" });
     entrar(".facts", { translate: "0 50px", scale: ".96" });

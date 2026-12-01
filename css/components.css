@@ -37,6 +37,12 @@
 .nav a:hover {
   background: var(--wash);
 }
+.nav a.destaque {
+  background: var(--orange-soft);
+}
+.nav a.destaque:hover {
+  background: var(--orange-soft-hover);
+}
 
 /* ---------- etiquetas ---------- */
 .tags {

@@ -16,7 +16,7 @@ Landing page e link da bio de Milena Barnabé. Abra o `index.html` no navegador 
       config.js           WhatsApp, Instagram e mensagens
       main.js             botões e contato
       animations.js       efeitos ligados à rolagem
-    assets/img/           logo, foto e ícone
+    assets/img/           logo, fotos e ícone
 
 ## O que editar
 
