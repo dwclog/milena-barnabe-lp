@@ -9,7 +9,7 @@
     "links"
     "intro";
   gap: 22px;
-  padding-top: 26px;
+  padding-top: 0;
 }
 .portrait {
   grid-area: photo;
@@ -19,6 +19,7 @@
   max-width: 440px;
   height: min(46vh, 430px);
   min-height: 270px;
+  margin-top: -12px; /* foto sobe, ficando logo abaixo do menu */
 }
 .portrait img {
   width: 100%;
@@ -95,6 +96,7 @@
     height: 100%;
     min-height: 660px;
     max-width: 540px;
+    margin-top: 0;
   }
   .portrait img {
     position: absolute;
@@ -439,4 +441,11 @@
 .site p {
   font-size: 13px;
   color: var(--on-dark-muted);
+}
+
+/* botão dentro do cartão da trilha */
+.stop .btn {
+  justify-self: start;
+  min-height: 52px;
+  margin-top: 6px;
 }
